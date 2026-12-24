@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad Visual Institucional UTEQ (Sólido Institucional) -->
+    <color name="verde_institucional">#17623B</color>
+    <color name="verde_oscuro">#103F2B</color>
+    <color name="verde_complementario">#23864D</color>
+    <color name="verde_suave">#E8F1EB</color>
+    <color name="verde_super_suave">#F0F5F2</color>
+    <color name="dorado_institucional">#C7A30A</color>
+    <color name="dorado_suave">#FFF8E1</color>
+    <color name="fondo_general">#F3F6F4</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="transparente">#00000000</color>
+    <color name="texto_principal">#22382C</color>
+    <color name="texto_secundario">#59675C</color>
+    <color name="texto_terciario">#88968B</color>
+    <color name="separador_sutil">#DEE6E0</color>
+    <color name="borde_tarjeta">#E2ECE5</color>
+    <color name="borde_insignia">#C8DCD0</color>
+    <color name="rojo_error">#D32F2F</color>
+    <color name="ripple_verde">#2017623B</color>
+    <color name="ripple_blanco">#33FFFFFF</color>
+    <color name="sombra_icono">#44000000</color>
+    <color name="icono_launcher">#3DDC84</color>
+</resources>

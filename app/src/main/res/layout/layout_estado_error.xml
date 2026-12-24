@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/vista_error"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_xxl"
+    android:visibility="gone">
+
+    <ImageView
+        android:id="@+id/img_error"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:contentDescription="@string/msg_sin_conexion"
+        android:src="@drawable/ic_wifi_off"
+        app:tint="@color/verde_institucional" />
+
+    <TextView
+        android:id="@+id/texto_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:gravity="center"
+        android:text="@string/msg_error_servidor"
+        android:textColor="@color/texto_principal"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_reintentar"
+        style="@style/Widget.UTEQ.Button.Primary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/accion_reintentar"
+        app:icon="@drawable/ic_refresh"
+        app:iconTint="@color/blanco" />
+</LinearLayout>

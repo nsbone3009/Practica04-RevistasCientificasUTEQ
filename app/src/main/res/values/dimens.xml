@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Márgenes y Espaciados Reutilizables -->
+    <dimen name="margin_horizontal">20dp</dimen>
+    <dimen name="margin_top_header">24dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+
+    <!-- Radios de Bordes Reutilizables -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+    <dimen name="search_corner_radius">24dp</dimen>
+    <dimen name="chip_corner_radius">12dp</dimen>
+    <dimen name="cover_corner_radius">12dp</dimen>
+
+    <!-- Elevaciones Reutilizables -->
+    <dimen name="card_elevation">1dp</dimen>
+    <dimen name="header_elevation">2dp</dimen>
+    <dimen name="bottom_bar_elevation">4dp</dimen>
+
+    <!-- Iconos y Áreas Táctiles Reutilizables -->
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="icon_size_sm">18dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="logo_header_width">110dp</dimen>
+    <dimen name="logo_header_height">42dp</dimen>
+    <dimen name="cover_width">90dp</dimen>
+    <dimen name="cover_height">116dp</dimen>
+    <dimen name="cover_sm_width">64dp</dimen>
+    <dimen name="cover_sm_height">84dp</dimen>
+    <dimen name="min_touch_target">48dp</dimen>
+    <dimen name="top_bar_height">56dp</dimen>
+    <dimen name="search_bar_height">48dp</dimen>
+
+    <!-- Tamaños de Texto Reutilizables (Jerarquía Tipográfica) -->
+    <dimen name="text_title_main">28sp</dimen>
+    <dimen name="text_title_section">20sp</dimen>
+    <dimen name="text_title_item">17sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+    <dimen name="text_small">12sp</dimen>
+    <dimen name="text_micro">11sp</dimen>
+</resources>

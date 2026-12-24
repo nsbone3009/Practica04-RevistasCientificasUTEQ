@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde_institucional</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorPrimaryContainer">@color/verde_suave</item>
+        <item name="colorOnPrimaryContainer">@color/verde_institucional</item>
+        <item name="colorSecondary">@color/dorado_institucional</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="android:statusBarColor">@color/verde_institucional</item>
+        <item name="android:navigationBarColor">@color/fondo_general</item>
+        <item name="android:windowBackground">@color/fondo_general</item>
+    </style>
+</resources>

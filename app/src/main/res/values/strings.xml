@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Revistas UTEQ</string>
+    <string name="sigla_uteq">UTEQ</string>
+    <string name="nombre_universidad">Universidad Técnica Estatal de Quevedo</string>
+    <string name="titulo_revistas">Revistas científicas</string>
+    <string name="subtitulo_revistas">Explora la producción académica e investigativa de la UTEQ.</string>
+    <string name="placeholder_buscar_revistas">Buscar revista&#8230;</string>
+    <string name="placeholder_buscar_articulos">Buscar artículo&#8230;</string>
+    <string name="titulo_ediciones">Ediciones de la revista</string>
+    <string name="titulo_articulos">Artículos científicos</string>
+    <string name="titulo_lectura">Lectura del artículo</string>
+    <string name="seccion_publicaciones">Publicaciones</string>
+    <string name="accion_ver_ediciones">Ver ediciones</string>
+    <string name="accion_ver_articulos">Ver artículos</string>
+    <string name="accion_descargar_pdf">Descargar PDF</string>
+    <string name="accion_abrir_html">Abrir HTML</string>
+    <string name="accion_reintentar">Reintentar</string>
+    <string name="msg_sin_conexion">Sin conexión a Internet</string>
+    <string name="msg_sin_resultados">No se encontraron resultados</string>
+    <string name="msg_error_servidor">Ocurrió un error al cargar la información.</string>
+    <string name="accion_limpiar">Limpiar búsqueda</string>
+    <string name="filtro_todos_anios">Todos los años</string>
+    <string name="desc_regresar">Regresar</string>
+    <string name="desc_buscar">Buscar</string>
+    <string name="desc_limpiar">Limpiar texto</string>
+    <string name="desc_actualizar">Actualizar contenido</string>
+    <string name="desc_logo_uteq">Logo oficial de la UTEQ</string>
+    <string name="desc_portada">Portada de la publicación</string>
+</resources>

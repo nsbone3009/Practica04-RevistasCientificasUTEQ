@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="150dp"
+    android:viewportWidth="120"
+    android:viewportHeight="150">
+
+    <!-- Escudo Ovalado Exterior -->
+    <path
+        android:pathData="M60,6 C42,6 32,18 32,38 C32,58 42,70 60,70 C78,70 88,58 88,38 C88,18 78,6 60,6 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="@color/blanco"
+        android:fillColor="@color/transparente" />
+
+    <!-- Anillo Oval Interior -->
+    <path
+        android:pathData="M60,12 C46,12 38,22 38,38 C38,54 46,64 60,64 C74,64 82,54 82,38 C82,22 74,12 60,12 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="@color/blanco"
+        android:fillColor="@color/transparente" />
+
+    <!-- Monograma Central UTE -->
+    <path
+        android:pathData="M50,22 L50,48 C50,52 54,55 60,55 C66,55 70,52 70,48 L70,22 M60,22 L60,46 M52,32 L68,32"
+        android:strokeWidth="3"
+        android:strokeColor="@color/blanco"
+        android:strokeLineCap="round"
+        android:fillColor="@color/transparente" />
+
+    <!-- Cinta Ribbon Base -->
+    <path
+        android:pathData="M26,65 C38,72 82,72 94,65 C88,78 32,78 26,65 Z"
+        android:strokeWidth="2"
+        android:strokeColor="@color/blanco"
+        android:fillColor="@color/transparente" />
+
+    <!-- Texto 1984 ECUADOR -->
+    <path
+        android:pathData="M38,72 L82,72"
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/blanco"
+        android:strokeLineCap="round" />
+
+    <!-- Texto UTEQ Gran Formato -->
+    <path
+        android:pathData="M10,98 L10,80 M22,80 L10,80 M22,80 L22,98 M32,80 L48,80 M40,80 L40,98 M54,80 L66,80 M54,80 L54,98 M54,98 L66,98 M54,89 L64,89 M74,80 C68,80 68,98 74,98 C80,98 80,80 74,80 Z M76,94 L82,100"
+        android:strokeWidth="5"
+        android:strokeColor="@color/blanco"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@color/transparente" />
+
+    <!-- Línea Superior Separadora -->
+    <path
+        android:pathData="M8,106 L112,106"
+        android:strokeWidth="2.5"
+        android:strokeColor="@color/blanco" />
+
+    <!-- Subtítulo UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO -->
+    <path
+        android:pathData="M8,112 L112,112"
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/blanco" />
+
+    <!-- Línea Inferior Separadora -->
+    <path
+        android:pathData="M8,142 L112,142"
+        android:strokeWidth="2.5"
+        android:strokeColor="@color/blanco" />
+</vector>

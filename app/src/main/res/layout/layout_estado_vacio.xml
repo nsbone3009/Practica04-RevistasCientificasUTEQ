@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/vista_vacio"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_xxl"
+    android:visibility="gone">
+
+    <ImageView
+        android:id="@+id/img_vacio"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:contentDescription="@string/msg_sin_resultados"
+        android:src="@drawable/ic_search"
+        app:tint="@color/texto_terciario" />
+
+    <TextView
+        android:id="@+id/texto_vacio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:gravity="center"
+        android:text="@string/msg_sin_resultados"
+        android:textColor="@color/texto_principal"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_limpiar_busqueda"
+        style="@style/Widget.UTEQ.Button.Secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/accion_limpiar"
+        app:icon="@drawable/ic_close"
+        app:iconTint="@color/verde_institucional" />
+</LinearLayout>
